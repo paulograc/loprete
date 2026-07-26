@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: ebook-ia-store
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: MP_ACCESS_TOKEN
+        sync: false
+      - key: SITE_URL
+        value: https://ia-ebook-paulo-graciano.netlify.app
+      - key: MP_EMAIL
+        value: paulograciano@gmail.com
+      - key: BACKEND_URL
+        sync: false
+      - key: WHATSAPP_NUMBER
+        value: 5511931528235
+      - key: PORT
+        value: 3000
